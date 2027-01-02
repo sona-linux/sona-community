@@ -1,0 +1,18 @@
+{
+  "name": "sona-broadcast-community",
+  "about": "Radio shows by keyboard and screen reader, with recording, a schedule and hourly playlists. Community Edition of Sona Broadcast Center",
+  "author": "Kevin Roberts, from the Sona team's Sona Broadcast Center",
+  "homepage": "https://github.com/kcrpine/sona-broadcast-center",
+  "source": {
+    "type": "github",
+    "owner": "kcrpine",
+    "repo": "sona-broadcast-center",
+    "rev": "f83f12d28c651fcd60403f407448506415d85119",
+    "hash": "sha256-P7Ij9jZdbbGyZBsHX9sde+//UJaUnEgAZJ05RYTB69k="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix",
+    "file": "package.nix"
+  }
+}
