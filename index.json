@@ -1,5 +1,5 @@
 {
-  "catalogRev": "2aef6c7de80af4ae7b93d0729061357e40d8cac2",
+  "catalogRev": "aa4eb015d92171576ef9e68a233e9efb86db8d0e",
   "format": 1,
   "programs": [
     {
@@ -135,7 +135,7 @@
       "homepage": "https://github.com/joshknnd1982/linda-addons",
       "license": "GPL-2.0-only",
       "name": "linda-addons",
-      "rev": "58511439bd0f272834d95c6b2822f59682568b6b",
+      "rev": "7482c09144d2a7b432c495d14b5cb5962a9f4330",
       "source": "https://github.com/joshknnd1982/linda-addons"
     },
     {
