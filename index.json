@@ -1,5 +1,5 @@
 {
-  "catalogRev": "aa4eb015d92171576ef9e68a233e9efb86db8d0e",
+  "catalogRev": "969b5142b97cd0f51c41112c1d918d7a6bea4d97",
   "format": 1,
   "programs": [
     {
@@ -191,6 +191,15 @@
       "name": "sona-arcade",
       "rev": "76f405377deff99aa9bd05438d944846377b2b46",
       "source": "https://github.com/sona-groop/sona-arcade"
+    },
+    {
+      "about": "Radio shows by keyboard and screen reader, with recording, a schedule and hourly playlists. Community Edition of Sona Broadcast Center",
+      "author": "Kevin Roberts, from the Sona team's Sona Broadcast Center",
+      "homepage": "https://github.com/kcrpine/sona-broadcast-center",
+      "license": "GPL-3.0-or-later",
+      "name": "sona-broadcast-community",
+      "rev": "f83f12d28c651fcd60403f407448506415d85119",
+      "source": "https://github.com/kcrpine/sona-broadcast-center"
     },
     {
       "about": "Ten learning apps and five hundred quiz questions",
